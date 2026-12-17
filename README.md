@@ -19,8 +19,8 @@
 
 ### Projects
 - [HiDF-Deepfake-Detection-ViT](https://github.com/YOUCI940805/HiDF-Deepfake-Detection-ViT)：以 Vision Transformer 偵測 Deepfake 影像
-- [Deepfake-Detection-Generalization-Study](https://github.com/YOUCI940805/Deepfake-Detection-Generalization-Study)：CLIP 跨資料集泛化研究
 - [Discord-Deepfake-Detection-Bot](https://github.com/YOUCI940805/Discord-Deepfake-Detection-Bot)：在 Discord 上傳圖片即可判斷真假
+- [Deepfake-Detection-Generalization-Study](https://github.com/YOUCI940805/Deepfake-Detection-Generalization-Study)：CLIP 跨資料集泛化研究
 
 <br clear="right">
 
