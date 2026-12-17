@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-dark.png" width="700">
+  <img src="assets/banner-dark.jpg" width="700">
 </p>
 
 <h2 align="center">Hi, I'm YOUCI</h2>
